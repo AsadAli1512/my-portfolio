@@ -46,13 +46,11 @@ export default function Contact() {
           <Col lg={5}>
             <span className="section-eyebrow">Get in touch</span>
             <h2 className="section-title text-start">
-              Tell me what you are trying to build
+              What are you working on?
             </h2>
             <p className="about-text">
-              Send over a short description of the problem and I will reply
-              within one business day with honest thoughts on whether it is a
-              good fit, a rough timeline, and what it would cost. No pressure
-              and no sales sequence.
+              Send a few lines about it. I'll reply within one business day with
+              whether I can help, a rough timeline and a price.
             </p>
 
             <div className="contact-details">
@@ -94,10 +92,10 @@ export default function Contact() {
               {status === "sent" ? (
                 <div className="contact-success">
                   <i className="bi bi-check-circle" />
-                  <h3>Thank you — your message is on its way</h3>
+                  <h3>Thanks, your message is on its way</h3>
                   <p>
-                    I have received your enquiry and will get back to you within
-                    one business day. If it is urgent, email me directly at{" "}
+                    I'll get back to you within one business day. If it's
+                    urgent, email me at{" "}
                     <a href={`mailto:${site.email}`}>{site.email}</a>.
                   </p>
                   <Button className="btn-ghost-cta" onClick={() => setStatus("idle")}>
@@ -134,7 +132,7 @@ export default function Contact() {
                         name="message"
                         as="textarea"
                         rows={5}
-                        placeholder="A few sentences about the problem, what you have tried, and any deadline you are working to."
+                        placeholder="What it is, what's broken or needed, and any deadline."
                         required
                       />
                     </Col>
@@ -152,7 +150,7 @@ export default function Contact() {
                     className="btn-primary-cta btn-lg-cta mt-4"
                     disabled={status === "sending"}
                   >
-                    {status === "sending" ? "Sending…" : "Send enquiry"}
+                    {status === "sending" ? "Sending…" : (<>Send message <i className="bi bi-send btn-arrow" /></>)}
                   </Button>
                   <p className="contact-privacy">
                     Your details are used only to reply to this enquiry.

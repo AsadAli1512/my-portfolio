@@ -1,5 +1,5 @@
 import { Container, Row, Col } from "react-bootstrap";
-import { motion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import { useState } from "react";
 import { faqs } from "../data/faq";
 
@@ -11,11 +11,8 @@ export default function FAQ() {
       <Container>
         <div className="section-head">
           <span className="section-eyebrow">Questions</span>
-          <h2 className="section-title">Before you get in touch</h2>
-          <p className="section-sub">
-            The things clients usually want to know first. If yours is not here,
-            ask me directly and I will answer plainly.
-          </p>
+          <h2 className="section-title">Common questions</h2>
+          <p className="section-sub">If yours isn't here, just ask.</p>
         </div>
 
         <Row className="justify-content-center">
@@ -23,26 +20,31 @@ export default function FAQ() {
             {faqs.map((f, i) => {
               const isOpen = open === i;
               return (
-                <motion.div
-                  className={`faq-item ${isOpen ? "is-open" : ""}`}
-                  key={f.q}
-                  initial={{ opacity: 0, y: 16 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.4 }}
-                  transition={{ duration: 0.4, delay: i * 0.05 }}
-                >
+                <div className={`faq-item ${isOpen ? "is-open" : ""}`} key={f.q}>
                   <button
                     className="faq-question"
                     onClick={() => setOpen(isOpen ? -1 : i)}
                     aria-expanded={isOpen}
+                    aria-controls={`faq-${i}`}
                   >
                     <span>{f.q}</span>
-                    <i className={`bi bi-${isOpen ? "dash" : "plus"}-lg`} />
+                    <i className="bi bi-plus-lg faq-icon" />
                   </button>
-                  <div className="faq-answer" hidden={!isOpen}>
-                    <p>{f.a}</p>
-                  </div>
-                </motion.div>
+                  <AnimatePresence initial={false}>
+                    {isOpen && (
+                      <motion.div
+                        id={`faq-${i}`}
+                        className="faq-answer"
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+                      >
+                        <p>{f.a}</p>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
               );
             })}
           </Col>

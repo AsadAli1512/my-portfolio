@@ -1,111 +1,87 @@
-// Ordered deliberately: paid client work first, since that is what a buyer
-// looks for, then AI and automation, then earlier applications.
-// Only Evergreen has the client's permission to be named. Other client work
-// stays anonymous, with no name or link, until the client agrees.
+// Only Evergreen may be named. Other client sites stay anonymous until the client agrees.
 
 export const caseStudies = [
   {
-    title: "Evergreen Services — Multi-Location Contractor Website",
+    title: "Evergreen Services",
+    subtitle: "Multi-location website for a junk removal and demolition company",
     url: "https://callevergreenservices.com",
+    tag: "Client website",
     intro:
-      "A live website for a South Florida dumpster rental, junk removal, demolition and excavation company. Each of its Google Business Profile listings has its own page, so local customers land on the right location.",
+      "A South Florida dumpster rental, junk removal, demolition and excavation company with six Google Business listings. Each listing now has its own page, so a customer searching in that area lands on the right one.",
     problem:
-      "The company runs several Google listings across Broward and Miami-Dade, each with its own address and phone number, and keeps adding more. A single generic website gives none of them a relevant page to link to, and the build had to grow without slowing down or getting harder to maintain.",
+      "Six listings across Broward and Miami-Dade, each with its own address and phone number, and more on the way. One generic website gave none of them a page worth linking to.",
     approach: [
       "A page for each listing, with its exact business details and content written for that area",
-      "Location pages generated from plain content files and checked at build time for missing details, overlong titles and duplicate listings",
-      "Structured data, metadata and a sitemap generated for every page",
-      "Quote form that emails each lead and keeps a backup copy on the server",
-      "Automated deployment to a VPS behind Cloudflare, with a health check and automatic rollback",
+      "Pages built from plain content files and checked at build time for missing details and duplicates",
+      "Schema, page titles and a sitemap generated for every page",
+      "Quote form that emails each lead and keeps a backup on the server",
+      "Deploys from GitHub to a VPS behind Cloudflare, with an automatic rollback if a release fails",
     ],
     outcome:
-      "Delivered and accepted, and the client has since come back for more work. There is no database to pay for or maintain: a new location is one content file and a deploy.",
+      "Delivered and accepted, and the client came back for more sites. Adding a new location is one content file and a deploy, with no database to pay for.",
     tech: ["Next.js", "Tailwind CSS", "Local SEO", "GitHub Actions", "Cloudflare"],
   },
   {
-    title: "JobShob — AI-Powered Recruitment Platform",
+    title: "JobShob",
+    subtitle: "AI recruitment platform, my final-year project",
     url: "https://jobshob.me",
+    tag: "Team project, live",
     intro:
-      "A live two-sided hiring platform. Candidates build a profile and apply; recruiters post roles and receive a shortlist that has already been screened and interviewed by AI.",
+      "A two-sided hiring platform that our team of three built at CUST. Candidates apply; recruiters get a shortlist that AI agents have already screened and interviewed. I built the React front end.",
     problem:
-      "The first phase of hiring is where recruiters lose most of their time. Sifting CVs, arranging interview slots and running introductory calls is slow, repetitive, and inconsistent from one candidate to the next.",
+      "Recruiters lose most of their time in the first round: reading CVs, booking interview slots and running the same intro call again and again.",
     approach: [
-      "CV parsing and scoring agent that reads each application and ranks it against the actual job requirements",
-      "Scheduling agent that arranges interview slots without a recruiter coordinating them",
-      "Interview agent that conducts the live interview with each selected candidate",
-      "Reporting agent that writes up every candidate and how they performed, so decisions are based on the same evidence each time",
+      "Four AI agents: CV scoring against the job, interview scheduling, a live interview, and a written report",
+      "My part: the React front end for both candidates and recruiters",
+      "Live text and audio interview screens wired to the agent back end",
     ],
     outcome:
-      "Recruiters open the platform to a shortlist that is already screened, interviewed and written up. The entire first phase of hiring runs without a recruiter present, and every candidate is assessed against the same criteria rather than whoever read the CV that day.",
-    tech: ["AI Agents", "LangGraph", "React", "n8n", "PostgreSQL"],
+      "Live at jobshob.me. Recruiters open a shortlist that's already screened, interviewed and written up, with every candidate judged on the same criteria.",
+    tech: ["React", "AI Agents", "LangGraph", "n8n", "PostgreSQL"],
   },
 ];
 
 export const projects = [
   {
     title: "Boat Removal Company Website",
-    desc: "A 45-page website for a South Florida boat removal company with eight Google listings: a page for each listing, a quote form that accepts photos, and analytics that track page views and phone clicks.",
-    link: null,
-    demo: null,
+    desc: "45 pages for a South Florida boat removal company with eight Google listings. Each listing has its own page, the quote form accepts photos, and analytics track phone clicks.",
     note: "Private client project",
     tech: ["Next.js", "Local SEO", "GA4", "Cloudflare"],
   },
   {
     title: "Cash Home Buyer Lead Site",
-    desc: "A lead generation website for a Florida home buying company. A two-step offer form with consent capture, spam protection and rate limiting sends each lead to the team by email and keeps a backup on the server.",
-    link: null,
-    demo: null,
+    desc: "Lead site for a Florida home buying company. A two-step offer form with spam protection sends every lead to the team by email.",
     note: "Private client project",
     tech: ["Next.js", "Lead Generation", "Local SEO"],
   },
   {
     title: "Content Library & Store",
-    desc: "A content library and equipment store with customer accounts, cart, checkout and order tracking, run from an admin panel that manages content, products, orders, customers, discounts and media.",
-    link: null,
-    demo: null,
+    desc: "A content library and equipment store with customer accounts, cart, checkout and an admin panel for products, orders and media.",
     note: "Private client project",
-    tech: ["Next.js", "PostgreSQL", "Drizzle ORM", "Admin Panel"],
+    tech: ["Next.js", "PostgreSQL", "Drizzle ORM"],
   },
   {
     title: "WhatsApp Interview Agent",
-    desc: "An automated interview agent that runs entirely over WhatsApp, built as an n8n workflow with no custom backend to maintain. Candidates are screened in the channel they already use.",
+    desc: "An interview agent that runs entirely over WhatsApp, built as an n8n workflow. Candidates are screened in the app they already use.",
     link: "https://github.com/AsadAli1512",
-    demo: null,
-    tech: ["n8n", "WhatsApp API", "Automation"],
+    tech: ["n8n", "WhatsApp API"],
   },
   {
     title: "LangGraph AI Agent",
-    desc: "A full-stack autonomous agent with persistent state, built on LangGraph with a Supabase and PostgreSQL data layer. Dockerised for either local or cloud deployment.",
+    desc: "An agent with memory between sessions, built on LangGraph with a Supabase and PostgreSQL data layer.",
     link: "https://github.com/AsadAli1512/Langgraph-AI-Agent",
-    demo: null,
-    tech: ["LangGraph", "Next.js", "Supabase", "Docker"],
+    tech: ["LangGraph", "Next.js", "Supabase"],
   },
   {
     title: "Conversational AI Chatbot",
-    desc: "A multi-model chatbot with a React front end and Flask backend, routed through OpenRouter so the underlying model can be swapped without touching application code.",
+    desc: "A React and Flask chatbot routed through OpenRouter, so the AI model can be swapped without touching the app.",
     link: "https://github.com/AsadAli1512/conversational-AI-chatbot",
-    demo: null,
     tech: ["React", "Flask", "Python", "OpenRouter"],
   },
   {
-    title: "Restaurant Menu Management",
-    desc: "A full MERN application for managing a restaurant menu — categorised items, full create and edit flows, and a responsive interface backed by MongoDB Atlas.",
+    title: "Restaurant Menu Manager",
+    desc: "A MERN app for managing a restaurant menu: categories, create and edit flows, and MongoDB Atlas behind it.",
     link: "https://github.com/AsadAli1512/MERN-Restaurant-Menu-Management-App-using-MERN",
-    demo: null,
     tech: ["MongoDB", "Express", "React", "Node.js"],
-  },
-  {
-    title: "Daily Recipe App",
-    desc: "A React application with complete create, read, update and delete flows and client-side routing, built to practise state management patterns cleanly.",
-    link: "https://github.com/AsadAli1512/daily-recipe-react-app",
-    demo: null,
-    tech: ["React", "React Router", "REST"],
-  },
-  {
-    title: "Hospital Management System",
-    desc: "A database-driven system for patient records and appointment scheduling, designed around normalised relational schema and transactional integrity.",
-    link: "https://github.com/AsadAli1512",
-    demo: null,
-    tech: ["SQL", "Database Design", "C++"],
   },
 ];

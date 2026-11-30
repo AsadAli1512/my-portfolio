@@ -8,19 +8,19 @@ const groups = [
     skills: ["React", "Next.js", "JavaScript", "Tailwind CSS", "Bootstrap", "Responsive UI", "Technical SEO", "Local SEO"],
   },
   {
-    title: "Backend & Data",
+    title: "Backend & data",
     icon: "bi-server",
-    skills: ["Node.js", "Express", "Python", "Flask", "PostgreSQL", "MongoDB", "REST APIs"],
+    skills: ["Node.js", "Express", "Python", "Flask", "PostgreSQL", "MongoDB", "Supabase", "MySQL"],
   },
   {
-    title: "AI & Automation",
+    title: "AI & automation",
     icon: "bi-robot",
-    skills: ["AI Agents", "LangGraph", "n8n", "OpenAI / OpenRouter", "Prompt design"],
+    skills: ["n8n", "LangGraph", "AI agents", "OpenAI / OpenRouter"],
   },
   {
-    title: "Engineering",
-    icon: "bi-tools",
-    skills: ["Git & GitHub", "GitHub Actions", "Linux VPS", "Cloudflare", "Docker", "Supabase", "Testing", "Data structures"],
+    title: "Shipping",
+    icon: "bi-rocket-takeoff",
+    skills: ["Git & GitHub", "GitHub Actions", "Linux VPS", "Cloudflare", "Vercel"],
   },
 ];
 
@@ -37,7 +37,7 @@ export default function Skills() {
           {groups.map((g, i) => (
             <Col md={6} lg={3} key={g.title}>
               <motion.div
-                className="skill-group"
+                className="skill-group spot"
                 initial={{ opacity: 0, y: 22 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}

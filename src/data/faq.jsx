@@ -1,29 +1,26 @@
-// Objection handling. These are the questions clients actually ask before
-// hiring someone in a different country.
-
 export const faqs = [
   {
-    q: "How do we handle the timezone difference?",
-    a: "I shift my working hours to overlap with yours, whichever timezone you are in, and I am reachable on Slack, WhatsApp or email throughout your working day. You also get a written progress update at the end of every working day, so you are never waiting to find out where things stand.",
+    q: "You're in Pakistan. How do we handle the time difference?",
+    a: "I overlap part of my working day with yours and send progress updates as the work moves. My recent client work is for US companies, so evening calls here are normal for me.",
   },
   {
     q: "How does payment work?",
-    a: "Through Upwork or Wise, whichever you prefer. Projects are split into milestones with payment released as each one is delivered and approved, so you are never paying ahead of work you have not seen.",
+    a: "Through Fiverr. Bigger projects are split into milestones, so you pay for each stage after you've seen it.",
   },
   {
-    q: "What if the project needs changes partway through?",
-    a: "Expected, and planned for. Work ships in reviewable milestones exactly so that changes surface early while they are still cheap. Small adjustments within the agreed scope are included; anything that meaningfully expands the scope gets a written estimate before I start it.",
+    q: "What if we need changes halfway through?",
+    a: "That's why I build in stages. Small changes within the agreed scope are included. If something adds real work, I'll tell you the cost before I start it.",
   },
   {
     q: "Who owns the code?",
-    a: "You do, completely, from the moment the final milestone is paid. You get the full repository, deployment access and documentation. Nothing is locked to me and nothing depends on my accounts.",
+    a: "You do. You get the full repository and access to everything it runs on. Nothing depends on my accounts.",
   },
   {
-    q: "What happens after delivery?",
-    a: "Every project includes a handover walkthrough, written documentation and 30 days of support for anything that breaks. Ongoing maintenance beyond that is available on a monthly retainer if you want it.",
+    q: "What happens after launch?",
+    a: "You get a short guide to how the site or app works, and I fix anything that breaks during the support period. Ongoing updates are available if you want them.",
   },
   {
-    q: "Can you work with our existing team and codebase?",
-    a: "Yes. I am comfortable joining an existing repository, following your conventions and working through pull requests and code review. I would rather match how your team already works than impose a different process.",
+    q: "Can you work on code someone else wrote?",
+    a: "Yes. A lot of my work is fixing apps that AI tools or other developers started. I look at it first and tell you what I find before you commit to anything.",
   },
 ];

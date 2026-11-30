@@ -8,7 +8,7 @@ export default function Footer() {
         <Row className="gy-4 align-items-center">
           <Col md={6}>
             <div className="footer-brand">{site.name}</div>
-            <p className="footer-tagline">{site.tagline}</p>
+            <p className="footer-tagline">{site.role}, {site.location}</p>
           </Col>
           <Col md={6} className="text-md-end">
             <div className="footer-links">
@@ -31,10 +31,7 @@ export default function Footer() {
           </Col>
         </Row>
         <div className="footer-base">
-          <span>
-            © {new Date().getFullYear()} {site.name}
-          </span>
-          <span>Built with React</span>
+          <span>© {new Date().getFullYear()} {site.name}</span>
         </div>
       </Container>
     </footer>

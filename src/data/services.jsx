@@ -1,68 +1,74 @@
-// Three offers, deliberately balanced: web development and automation carry
-// equal weight. Pricing is not listed — every project is quoted after a call,
-// based on scope and the client situation.
-
 export const services = [
   {
-    icon: "bi-window",
-    title: "Business Websites",
+    icon: "bi-geo-alt",
+    title: "Local business websites",
     summary:
-      "Professional websites for businesses that need to look credible and be found.",
+      "For junk removal, cleaning, contractors and other service companies that live on phone calls.",
     deliverables: [
-      "Custom design built around your brand, not a template",
-      "Fast, responsive and readable on every screen size",
-      "Search engine fundamentals: clean markup, meta tags, sitemap, and a page for each location you serve",
-      "A simple way for you to update content yourself after launch",
+      "A page for every city and every Google Business location",
+      "Call button on every page and a quote form that emails you",
+      "Titles, local business schema and a sitemap set up properly",
+      "Custom Next.js code, so there are no plugins to keep updating",
     ],
-    timeline: "2 – 4 weeks",
+    timeline: "1 – 3 weeks",
+  },
+  {
+    icon: "bi-wrench-adjustable",
+    title: "Fixing AI-built apps",
+    summary:
+      "Built something with Lovable, Bolt, Replit, Cursor or Claude Code and got stuck? I'll get it working and live.",
+    deliverables: [
+      "Login, database and Supabase errors",
+      "Builds that fail or won't deploy",
+      "Layouts that break on phones",
+    ],
+    timeline: "1 – 5 days",
   },
   {
     icon: "bi-code-slash",
-    title: "Web Applications",
+    title: "Web applications",
     summary:
-      "Full-stack applications with real users, real data and an admin panel behind them.",
+      "Full-stack apps with real users, a database and an admin area behind them.",
     deliverables: [
-      "React front end with a responsive, accessible interface",
-      "Node or Python back end with a proper database layer",
-      "Authentication, admin controls and deployment included",
-      "Clean, documented code you can hand to another developer",
+      "React or Next.js front end that works on every screen",
+      "Node or Python back end with PostgreSQL or MongoDB",
+      "Logins, admin tools and deployment included",
     ],
-    timeline: "4 – 8 weeks",
+    timeline: "3 – 8 weeks",
   },
   {
     icon: "bi-diagram-3",
-    title: "AI & Workflow Automation",
+    title: "AI & workflow automation",
     summary:
-      "Repetitive work moved into automated pipelines and AI agents, so your team stops doing it by hand.",
+      "The copy-paste work your team does every day, moved into n8n workflows and AI steps.",
     deliverables: [
-      "Your process mapped and documented before any build",
-      "Automation built in n8n with your existing tools connected",
-      "AI agents where they genuinely help, conventional code where they do not",
-      "Error handling, failure alerts and a written runbook at handover",
+      "Your process written down and agreed before I build",
+      "Workflows in your own n8n account, connected to your tools",
+      "Alerts when a step fails, plus a short runbook",
     ],
-    timeline: "1 – 4 weeks",
+    timeline: "1 – 3 weeks",
   },
 ];
 
 export const process = [
   {
     step: "01",
-    title: "Discovery call",
-    body: "A 30-minute call to understand the problem. No charge, and no obligation to continue.",
+    title: "Tell me the problem",
+    body: "A short message or call about what you need. If I'm not the right person for it, I'll say so.",
   },
   {
     step: "02",
-    title: "Written proposal",
-    body: "Scope, timeline, milestones and a fixed quote in writing before any work starts.",
+    title: "Fixed scope and price",
+    body: "You get the scope, timeline and price in writing before any work starts.",
   },
   {
     step: "03",
-    title: "Build in milestones",
-    body: "Work ships in reviewable stages. You see progress and can redirect early rather than at the end.",
+    title: "Build in stages",
+    body: "You see working progress along the way and can change direction early.",
   },
   {
     step: "04",
-    title: "Handover and support",
-    body: "Documentation, a walkthrough session, and 30 days of support after delivery.",
+    title: "Handover",
+    body: "The code is yours, with a short guide on how it works and support after launch.",
   },
 ];
