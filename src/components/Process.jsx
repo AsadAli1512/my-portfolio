@@ -4,7 +4,7 @@ import { process } from "../data/services";
 
 export default function Process() {
   return (
-    <section id="process" className="section">
+    <section id="process" className="section section-alt">
       <Container>
         <div className="section-head">
           <span className="section-eyebrow">Process</span>

@@ -1,6 +1,23 @@
-// Only Evergreen may be named. Other client sites stay anonymous until the client agrees.
 
 export const caseStudies = [
+  {
+    title: "JobShob",
+    subtitle: "AI recruitment platform, my final-year project",
+    url: "https://jobshob.me",
+    tag: "Team project, live",
+    intro:
+      "A two-sided hiring platform that our team of three built at CUST. Candidates apply; recruiters get a shortlist that AI agents have already screened and interviewed. I built the React front end.",
+    problem:
+      "Recruiters lose most of their time in the first round: reading CVs, booking interview slots and running the same intro call again and again.",
+    approach: [
+      "Four AI agents: CV scoring against the job, interview scheduling, a live interview, and a written report",
+      "My part: the React front end for both candidates and recruiters",
+      "Live text and audio interview screens wired to the agent back end",
+    ],
+    outcome:
+      "Live at jobshob.me. Recruiters open a shortlist that's already screened, interviewed and written up, with every candidate judged on the same criteria.",
+    tech: ["React", "AI Agents", "LangGraph", "n8n", "PostgreSQL"],
+  },
   {
     title: "Evergreen Services",
     subtitle: "Multi-location website for a junk removal and demolition company",
@@ -21,39 +38,9 @@ export const caseStudies = [
       "Delivered and accepted, and the client came back for more sites. Adding a new location is one content file and a deploy, with no database to pay for.",
     tech: ["Next.js", "Tailwind CSS", "Local SEO", "GitHub Actions", "Cloudflare"],
   },
-  {
-    title: "JobShob",
-    subtitle: "AI recruitment platform, my final-year project",
-    url: "https://jobshob.me",
-    tag: "Team project, live",
-    intro:
-      "A two-sided hiring platform that our team of three built at CUST. Candidates apply; recruiters get a shortlist that AI agents have already screened and interviewed. I built the React front end.",
-    problem:
-      "Recruiters lose most of their time in the first round: reading CVs, booking interview slots and running the same intro call again and again.",
-    approach: [
-      "Four AI agents: CV scoring against the job, interview scheduling, a live interview, and a written report",
-      "My part: the React front end for both candidates and recruiters",
-      "Live text and audio interview screens wired to the agent back end",
-    ],
-    outcome:
-      "Live at jobshob.me. Recruiters open a shortlist that's already screened, interviewed and written up, with every candidate judged on the same criteria.",
-    tech: ["React", "AI Agents", "LangGraph", "n8n", "PostgreSQL"],
-  },
 ];
 
 export const projects = [
-  {
-    title: "Boat Removal Company Website",
-    desc: "45 pages for a South Florida boat removal company with eight Google listings. Each listing has its own page, the quote form accepts photos, and analytics track phone clicks.",
-    note: "Private client project",
-    tech: ["Next.js", "Local SEO", "GA4", "Cloudflare"],
-  },
-  {
-    title: "Cash Home Buyer Lead Site",
-    desc: "Lead site for a Florida home buying company. A two-step offer form with spam protection sends every lead to the team by email.",
-    note: "Private client project",
-    tech: ["Next.js", "Lead Generation", "Local SEO"],
-  },
   {
     title: "Content Library & Store",
     desc: "A content library and equipment store with customer accounts, cart, checkout and an admin panel for products, orders and media.",
@@ -83,5 +70,40 @@ export const projects = [
     desc: "A MERN app for managing a restaurant menu: categories, create and edit flows, and MongoDB Atlas behind it.",
     link: "https://github.com/AsadAli1512/MERN-Restaurant-Menu-Management-App-using-MERN",
     tech: ["MongoDB", "Express", "React", "Node.js"],
+  },
+];
+
+export const liveSites = [
+  {
+    name: "Captain's Boat Removal & Salvage",
+    trade: "Boat removal, South Florida and Tampa Bay",
+    url: "https://captainsboatservices.com/",
+    image: "/work/captains.webp",
+    icon: "/work/captains-icon.png",
+    desc: "45 pages for a company with eight Google listings. Each listing has its own page, and the quote form takes photos of the boat.",
+  },
+  {
+    name: "The Hoarding Cleanup Company",
+    trade: "Hoarding cleanup, South Florida",
+    url: "https://thehoardingcleanupcompany.com/",
+    image: "/work/hoarding.webp",
+    icon: "/work/hoarding-icon.png",
+    desc: "A calm, respectful site for a sensitive service, with pages for each service, the people it helps, the areas it covers, and guides.",
+  },
+  {
+    name: "Prime Offer Home Buyers",
+    trade: "Cash home buyer, Florida",
+    url: "https://primeofferbuyers.com/",
+    image: "/work/primeoffer.webp",
+    icon: "/work/primeoffer-icon.png",
+    desc: "A lead site with a two-step cash offer form. Every lead goes straight to the team by email, with spam protection.",
+  },
+  {
+    name: "Evergreen Services",
+    trade: "Junk removal, dumpsters and demolition, South Florida",
+    url: "https://callevergreenservices.com/",
+    image: "/work/evergreen.webp",
+    icon: "/work/evergreen-icon.png",
+    desc: "A page for each of six Google Business locations, with a quote form that emails every lead.",
   },
 ];

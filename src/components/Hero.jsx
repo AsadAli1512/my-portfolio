@@ -1,6 +1,6 @@
 import { Container, Row, Col } from "react-bootstrap";
 import { motion, useReducedMotion } from "framer-motion";
-import mypic from "../assets/mypic2.png";
+import mypic from "../assets/asad.webp";
 import { site } from "../data/site";
 import CountUp from "./CountUp";
 
@@ -90,7 +90,7 @@ export default function Hero() {
               {proofPoints.map((p) => (
                 <div className="proof-item" key={p.label}>
                   <span className="proof-value">
-                    <CountUp to={p.value} />
+                    <CountUp to={p.value} />+
                   </span>
                   <span className="proof-label">{p.label}</span>
                 </div>
@@ -106,7 +106,7 @@ export default function Hero() {
               transition={{ duration: 0.8, ease }}
             >
               <div className="hero-portrait-ring" />
-              <img src={mypic} alt={site.name} className="hero-portrait" width="420" height="438" />
+              <img src={mypic} alt={site.name} className="hero-portrait" width="516" height="519" />
 
               <motion.div
                 className="floating-card card-top"

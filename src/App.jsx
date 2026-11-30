@@ -6,6 +6,7 @@ import Hero from "./components/Hero";
 import Services from "./components/Services";
 import CaseStudy from "./components/CaseStudy";
 import Projects from "./components/Projects";
+import LiveSites from "./components/LiveSites";
 import Process from "./components/Process";
 import About from "./components/About";
 import Skills from "./components/Skills";
@@ -42,6 +43,7 @@ function App() {
           <Hero />
           <Services />
           <CaseStudy />
+          <LiveSites />
           <Projects />
           <Process />
           <About />

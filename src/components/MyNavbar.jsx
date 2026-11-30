@@ -6,6 +6,7 @@ import { site } from "../data/site";
 const links = [
   { href: "#services", label: "Services" },
   { href: "#work", label: "Work" },
+  { href: "#sites", label: "Live sites" },
   { href: "#process", label: "Process" },
   { href: "#about", label: "About" },
   { href: "#faq", label: "FAQ" },

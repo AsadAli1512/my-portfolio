@@ -4,14 +4,14 @@ import { projects } from "../data/projects";
 
 export default function Projects() {
   return (
-    <section id="projects" className="section section-alt">
+    <section id="projects" className="section">
       <Container>
         <div className="section-head">
-          <span className="section-eyebrow">More work</span>
-          <h2 className="section-title">Client sites and side projects</h2>
+          <span className="section-eyebrow">Projects</span>
+          <h2 className="section-title">Other things I've built</h2>
           <p className="section-sub">
-            Client projects stay private unless the client says otherwise. My own
-            projects link to their source on GitHub.
+            A private client build and my own projects. The open-source ones link
+            to their code on GitHub.
           </p>
         </div>
 

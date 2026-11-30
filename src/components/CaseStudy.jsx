@@ -10,7 +10,7 @@ export default function CaseStudy() {
           <span className="section-eyebrow">Case studies</span>
           <h2 className="section-title">Two builds, start to finish</h2>
           <p className="section-sub">
-            A client website and my final-year AI platform: what the problem
+            My final-year AI platform and a client website: what the problem
             was, what got built, and how it turned out.
           </p>
         </div>
